@@ -1,0 +1,77 @@
+/* ==========================================================================
+   Sistema de Gestión de Citas Médicas - Estilos personalizados
+   Complementa el tema de Bootstrap 5.
+   ========================================================================== */
+
+:root {
+    --smc-primary: #0d6efd;
+    --smc-primary-dark: #0a58ca;
+    --smc-bg: #f5f7fb;
+}
+
+body {
+    background-color: var(--smc-bg);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.navbar-brand {
+    letter-spacing: 0.3px;
+}
+
+.card {
+    border-radius: 0.9rem;
+}
+
+/* Tarjetas descriptivas de la portada */
+.module-card {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.module-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.75rem 1.5rem rgba(13, 110, 253, 0.12);
+}
+
+code {
+    font-size: 0.85em;
+    color: var(--smc-primary-dark);
+}
+
+footer a {
+    color: inherit;
+}
+
+/* Módulo de pacientes */
+.table > :not(caption) > * > * {
+    vertical-align: middle;
+}
+
+.table td .btn-sm {
+    white-space: nowrap;
+}
+
+textarea.form-control {
+    resize: vertical;
+}
+
+/* Dashboard administrativo */
+.dashboard-card {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.75rem 1.5rem rgba(13, 110, 253, 0.12);
+}
+
+.metric-icon {
+    width: 3rem;
+    height: 3rem;
+    flex-shrink: 0;
+}
+
+.metric-value {
+    font-size: 2.1rem;
+    font-weight: 700;
+    line-height: 1;
+}

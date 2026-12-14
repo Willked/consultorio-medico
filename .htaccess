@@ -1,0 +1,20 @@
+# ==========================================================================
+# Sistema de Gestión de Citas Médicas - Configuración Apache (XAMPP)
+# Requiere mod_rewrite habilitado (activo por defecto en XAMPP).
+# ==========================================================================
+
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Bloquear acceso directo a carpetas internas de la aplicación
+    RewriteRule ^(config|core|controllers|models|views|database|bin)(/.*)?$ - [F,L]
+
+    # Redirigir al front controller cualquier ruta que no corresponda a un
+    # archivo o directorio real. Los assets de public/ se sirven directamente.
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+</IfModule>
