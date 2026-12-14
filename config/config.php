@@ -26,7 +26,9 @@ define('BASE_PATH', dirname(__DIR__));
 $scheme  = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
 $host    = $_SERVER['HTTP_HOST'] ?? 'localhost';
 $script  = str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? '/index.php');
-$baseDir = rtrim(dirname($script), '/');
+// Normaliza también el separador que dirname() puede devolver en Windows
+// cuando la aplicación se sirve desde la raíz del servidor web.
+$baseDir = rtrim(str_replace('\\', '/', dirname($script)), '/');
 
 define('BASE_URL', $scheme . '://' . $host . $baseDir);
 define('ASSETS_URL', BASE_URL . '/public');

@@ -16,5 +16,19 @@
 Thumbs.db
 .DS_Store
 
-# Dependencias (el proyecto no usa Composer)
+# Dependencias de desarrollo administradas por Composer (PHPUnit)
 /vendor/
+
+# Credenciales locales de pruebas (no versionar contraseñas)
+/tests/.env.testing.local
+
+# Caché de PHPUnit
+.phpunit.result.cache
+
+# Dependencias de Node.js y pruebas E2E con Playwright
+/node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/.playwright/
