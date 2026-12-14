@@ -1,0 +1,20 @@
+# ==========================================================================
+# Sistema de Gestión de Citas Médicas - Archivos ignorados por Git
+# ==========================================================================
+
+# IDE / editores
+.idea/
+.vscode/
+*.code-workspace
+
+# Logs y archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
+
+# Dependencias (el proyecto no usa Composer)
+/vendor/
